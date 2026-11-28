@@ -32,8 +32,8 @@ Playtests run in the browser on an invite-only itch.io page. If you've been invi
 link and the password. If you'd like to take part in a future round, open an issue saying so.
 
 ## A list of those who contributed to playtesting! This is not the full list, nor are they listed in any particular order!
-1.) SelfAboutMad
-2.) Gott
+- 1.) SelfAboutMad
+- 2.) Gott
 
 ## Reporting something
 
