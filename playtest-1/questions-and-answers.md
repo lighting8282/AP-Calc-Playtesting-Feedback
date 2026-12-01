@@ -30,8 +30,13 @@ that way.
 ---
 ### 2. Spamming the same digit: For example, target is 6, you cannot do 1+1+1+1+1+1.
 **Type:** Rework
+
 **Reported:** 2026-11-27
+
 **What happened:** There was no current limit to spamming of digits.
+
 **Why:** I left it like that and left it up to playtesting
+
 **Answer:** Limit going forward is 3. This is subject to change.
+
 ---
