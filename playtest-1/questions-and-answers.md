@@ -34,3 +34,4 @@ that way.
 **What happened:** There was no current limit to spamming of digits.
 **Why:** I left it like that and left it up to playtesting
 **Answer:** Limit going forward is 3. This is subject to change.
+---
